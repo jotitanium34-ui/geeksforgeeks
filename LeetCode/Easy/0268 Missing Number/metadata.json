@@ -1,0 +1,10 @@
+{
+  "code": "class Solution(object):\n    def missingNumber(self, nums):\n        for i in range(len(nums)+1):\n           if i not in nums:\n                return i\n\n        ",
+  "difficulty": "Easy",
+  "language": "python",
+  "platform": "LeetCode",
+  "problemName": "Missing Number",
+  "problemNumber": "268",
+  "submissionDate": "2026-09-25T08:52:35.917Z",
+  "submissionUrl": "https://leetcode.com/problems/missing-number/"
+}
